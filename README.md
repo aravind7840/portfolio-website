@@ -1,0 +1,1 @@
+Visual assets can be placed here. The current portfolio uses CSS, SVG-like React compositions, and motion graphics for a lightweight build.
